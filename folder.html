@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CourseMerge — Choose Save Folder</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f7f9fd;
+        color: #161b29;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 24px;
+      }
+      .card {
+        max-width: 480px;
+        width: 100%;
+        background: #fff;
+        border: 1px solid #dbe2ef;
+        border-radius: 10px;
+        padding: 28px;
+        box-shadow: 0 2px 6px rgba(22, 27, 41, 0.06);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 20px;
+      }
+      p {
+        margin: 0 0 18px;
+        color: #3b4459;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 6px;
+        border: 1px solid #223ec4;
+        background: #3155f5;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: #2443d6;
+      }
+      .status {
+        margin-top: 14px;
+        font-size: 13px;
+        color: #15803d;
+        font-weight: 500;
+      }
+      .err {
+        margin-top: 14px;
+        font-size: 13px;
+        color: #b91c1c;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Choose CourseMerge Save Folder</h1>
+      <p>
+        Pick a folder (such as your <strong>Downloads</strong> folder or a study
+        folder) once so CourseMerge can save all unit PDFs, separate PPTs, and
+        the combined PDF directly without asking where to save each file.
+      </p>
+      <button id="pick-btn" type="button" class="btn">
+        Choose save folder
+      </button>
+      <div id="status" class="status" hidden></div>
+      <div id="error" class="err" hidden></div>
+    </main>
+    <script type="module" src="/src/folder/main.ts"></script>
+  </body>
+</html>
