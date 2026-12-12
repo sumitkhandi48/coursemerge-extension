@@ -2,16 +2,27 @@
 
 CourseMerge is a Chrome extension that downloads the materials from a selected PESU Academy unit and combines its PDFs in the order shown on the course page. PowerPoint decks are saved in a `ppt/` folder alongside the original PDFs.
 
-## Install from source
+## Install in Chrome
 
-Build with Node.js 24 and npm.
+### Install a release ZIP
+
+1. Open [GitHub Releases](https://github.com/sumitkhandi48/coursemerge-extension/releases) and download the Chrome ZIP from **Assets** when it is available. Its name follows `coursemerge-v<version>-chrome.zip`, for example `coursemerge-v1.0.13-chrome.zip`.
+2. Extract the ZIP.
+3. Open `chrome://extensions`, enable **Developer mode**, and select **Load unpacked**.
+4. Choose the extracted `coursemerge-chrome/` folder containing `manifest.json`.
+
+GitHub’s **Source code (zip)** contains the source files. Use the build instructions below if that is the archive you downloaded or if a Chrome ZIP is unavailable.
+
+### Build from source
+
+Clone the repository or extract the source ZIP. From the project folder, run these commands with Node.js 24 and npm.
 
 ```sh
 npm ci
 npm run build
 ```
 
-Open `chrome://extensions`, enable **Developer mode**, select **Load unpacked**, and choose `dist/`. If you’re installing from a packaged release, extract the ZIP and choose the folder containing `manifest.json`.
+Open `chrome://extensions`, enable **Developer mode**, select **Load unpacked**, and choose `dist/`.
 
 ## Merge a unit
 
